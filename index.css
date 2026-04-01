@@ -1,0 +1,457 @@
+/* --- PROFESSIONAL MOBILE APP DESIGN SYSTEM --- */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+:root {
+    /* Primary Palette */
+    --primary: #06B6D4;
+    --primary-light: #22D3EE;
+    --primary-dark: #0891B2;
+
+    /* Accent */
+    --accent-purple: #9333EA;
+    --accent-orange: #F97316;
+    --accent-pink: #EC4899;
+    --accent-yellow: #FBBF24;
+    --success: #10B981;
+    --error: #EF4444;
+
+    /* Surfaces */
+    --bg: #FAFAFA;
+    --card: #FFFFFF;
+    --card-border: rgba(0, 0, 0, 0.04);
+
+    /* Safe Areas */
+    --sat: env(safe-area-inset-top, 0px);
+    --sab: env(safe-area-inset-bottom, 0px);
+    --sal: env(safe-area-inset-left, 0px);
+    --sar: env(safe-area-inset-right, 0px);
+
+    /* Text */
+    --text-primary: #0f172a;
+    --text-secondary: #64748b;
+    --text-muted: #94a3b8;
+}
+
+
+/* ========== ANIMATIONS ========== */
+@keyframes float {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+/* ========== BASE ========== */
+body {
+    background: var(--bg);
+    color: #0f172a;
+    font-family: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+    min-height: 100vh;
+    min-height: -webkit-fill-available;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* ========== SAFE AREA HELPERS ========== */
+.safe-top {
+    padding-top: var(--sat);
+}
+
+.safe-bottom {
+    padding-bottom: var(--sab);
+}
+
+.safe-x {
+    padding-left: var(--sal);
+    padding-right: var(--sar);
+}
+
+/* ========== FULLSCREEN MODAL ========== */
+.fullscreen-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 50;
+    background: white;
+    font-family: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+    overflow: hidden;
+}
+
+/* ========== SCROLLBAR HIDING ========== */
+.no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+
+/* ========== ANIMATIONS ========== */
+@keyframes icon-float {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-6px);
+    }
+}
+
+@keyframes icon-pulse {
+
+    0%,
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+
+    50% {
+        transform: scale(1.1);
+        opacity: 0.8;
+    }
+}
+
+@keyframes icon-wiggle {
+
+    0%,
+    100% {
+        transform: rotate(0deg);
+    }
+
+    25% {
+        transform: rotate(8deg);
+    }
+
+    75% {
+        transform: rotate(-8deg);
+    }
+}
+
+@keyframes slide-up {
+    from {
+        transform: translateY(100%);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+@keyframes fade-in {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes scale-in {
+    from {
+        transform: scale(0.9);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+@keyframes pulse-ring {
+    0% {
+        transform: scale(0.8);
+        opacity: 0.5;
+    }
+
+    100% {
+        transform: scale(1.5);
+        opacity: 0;
+    }
+}
+
+@keyframes siri-orb {
+    0% {
+        transform: scale(1) rotate(0deg);
+        filter: hue-rotate(0deg) blur(2px);
+    }
+
+    50% {
+        transform: scale(1.1) rotate(180deg);
+        filter: hue-rotate(90deg) blur(4px);
+    }
+
+    100% {
+        transform: scale(1) rotate(360deg);
+        filter: hue-rotate(0deg) blur(2px);
+    }
+}
+
+.animate-float {
+    animation: icon-float 3s ease-in-out infinite;
+}
+
+.animate-pulse-slow {
+    animation: icon-pulse 4s ease-in-out infinite;
+}
+
+.animate-wiggle {
+    animation: icon-wiggle 5s ease-in-out infinite;
+}
+
+.animate-slide-up {
+    animation: slide-up 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.animate-fade-in {
+    animation: fade-in 0.3s ease-out;
+}
+
+.animate-scale-in {
+    animation: scale-in 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.animate-pulse-ring {
+    animation: pulse-ring 2s cubic-bezier(0.455, 0.03, 0.515, 0.955) infinite;
+}
+
+.animate-orb-super {
+    animation: siri-orb 6s linear infinite;
+}
+
+/* ========== TOUCH INTERACTIONS ========== */
+.touch-card {
+    transition: transform 0.15s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.15s ease;
+    -webkit-user-select: none;
+    user-select: none;
+}
+
+.touch-card:active {
+    transform: scale(0.97) !important;
+}
+
+.touch-btn {
+    transition: transform 0.1s ease, opacity 0.1s ease;
+    -webkit-user-select: none;
+    user-select: none;
+}
+
+.touch-btn:active {
+    transform: scale(0.95);
+    opacity: 0.9;
+}
+
+/* ========== SCROLLBAR ========== */
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+
+.no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+    display: none;
+}
+
+.scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+    width: 3px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+    background: rgba(0, 0, 0, 0.08);
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar {
+    width: 4px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    background: rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+}
+
+/* ========== GLASS CARD (for dark overlays) ========== */
+.glass-card {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+/* ========== FULL SCREEN MODAL ========== */
+.fullscreen-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    background: var(--bg);
+    padding-top: var(--sat);
+    padding-bottom: var(--sab);
+    padding-left: var(--sal);
+    padding-right: var(--sar);
+    animation: fade-in 0.2s ease-out;
+}
+
+/* ========== QUESTION CARD ========== */
+.question-text {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    font-weight: 500;
+    color: #1e293b;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+}
+
+.option-btn {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    width: 100%;
+    padding: 1rem 1.25rem;
+    border-radius: 1rem;
+    border: 2px solid #e2e8f0;
+    background: white;
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: #334155;
+    text-align: left;
+    transition: all 0.2s ease;
+    min-height: 56px;
+    -webkit-user-select: none;
+    user-select: none;
+}
+
+.option-btn:active {
+    transform: scale(0.98);
+}
+
+.option-btn.selected {
+    border-color: var(--primary);
+    background: rgba(6, 182, 212, 0.06);
+    color: var(--primary-dark);
+}
+
+.option-btn.correct {
+    border-color: var(--success);
+    background: rgba(16, 185, 129, 0.08);
+    color: #065f46;
+}
+
+.option-btn.wrong {
+    border-color: var(--error);
+    background: rgba(239, 68, 68, 0.08);
+    color: #991b1b;
+}
+
+.option-btn.dimmed {
+    opacity: 0.45;
+    border-color: #e2e8f0;
+}
+
+.option-badge {
+    width: 2rem;
+    height: 2rem;
+    min-width: 2rem;
+    border-radius: 0.625rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 0.8rem;
+    background: #f1f5f9;
+    color: #64748b;
+    flex-shrink: 0;
+}
+
+/* ========== ANIMATIONS ========== */
+@keyframes pulse-ring-anim {
+    0% {
+        transform: scale(0.8);
+        opacity: 0.6;
+    }
+
+    50% {
+        transform: scale(1.4);
+        opacity: 0;
+    }
+
+    100% {
+        transform: scale(0.8);
+        opacity: 0.6;
+    }
+}
+
+.animate-pulse-ring {
+    animation: pulse-ring-anim 2s ease-in-out infinite;
+}
+
+@keyframes slide-up-anim {
+    from {
+        transform: translateY(20px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.animate-slide-up {
+    animation: slide-up-anim 0.3s ease-out;
+}
+
+@keyframes scale-in-anim {
+    from {
+        transform: scale(0.9);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.animate-scale-in {
+    animation: scale-in-anim 0.4s ease-out;
+}
+
+@keyframes fade-in-anim {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+.animate-fade-in {
+    animation: fade-in-anim 0.3s ease-out;
+}
