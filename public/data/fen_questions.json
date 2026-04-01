@@ -1,0 +1,1802 @@
+[
+    {
+        "id": "1",
+        "ders": "Fizik",
+        "konu": "Kuvvet ve Denge",
+        "soruMetni": "Ahmet ve Canan bir koltuğa şekildeki gibi sola doğru sırasıyla 25 N ve 10 N’lik kuvvetleri birlikte uygulamaktadır. Bu esnada koltuk ve yatay yüzey arasında 5 N’lik kinetik sürtünme kuvveti oluşmaktadır. Buna göre hareket esnasında koltuğa etkiyen net kuvvetin büyüklüğü ve yönü aşağıdakilerden hangisidir?",
+        "soruGorseli": "/data/fenimages/1.png",
+        "siklar": [
+            {
+                "id": "A",
+                "text": "10 N - Sol"
+            },
+            {
+                "id": "B",
+                "text": "30 N - Sol"
+            },
+            {
+                "id": "C",
+                "text": "30 N - Sağ"
+            },
+            {
+                "id": "D",
+                "text": "40 N - Sol"
+            },
+            {
+                "id": "E",
+                "text": "40 N - Sağ"
+            }
+        ],
+        "dogruCevap": "B"
+    },
+    {
+        "id": "2",
+        "ders": "Fizik",
+        "konu": "Hareket",
+        "soruMetni": "Ali kolundaki akıllı saat sayesinde günlük adım sayısını ölçebilmektedir. Saat 08.00’de evinin dış kapısından çıkıp akşam 16.00’da evinin dış kapısındaki aynı noktaya geri dönen Ali bu zaman aralığında toplam 10.000 adım attığını tespit ediyor. Ali’nin bir adımı ortalama 80 cm olduğuna göre belirtilen saatler arasındaki ortalama hızının büyüklüğü kaç km/h’tir?",
+        "soruGorseli": "/data/fenimages/2.png",
+        "siklar": [
+            {
+                "id": "A",
+                "text": "0"
+            },
+            {
+                "id": "B",
+                "text": "2"
+            },
+            {
+                "id": "C",
+                "text": "4"
+            },
+            {
+                "id": "D",
+                "text": "6"
+            },
+            {
+                "id": "E",
+                "text": "8"
+            }
+        ],
+        "dogruCevap": "A"
+    },
+    {
+        "id": "3",
+        "ders": "Fizik",
+        "konu": "Madde ve Özkütle",
+        "soruMetni": "Melike, marketten aldığı elmayı yıkamak için bir kaba bir miktar su doldurup elmayı içerisine bırakıyor. Daha sonra elmanın bulunduğu kaptaki suya aynı sıcaklıkta bir miktar sirke döktüğünde kap tabanında batmış hâlde bulunan elma şekildeki gibi yüzmeye başlıyor. Sirke ile elma arasındaki etkileşim ihmal edildiğine göre; I. Sirkeli suyun özkütlesi suyun özkütlesinden daha büyüktür. II. Suyun özkütlesi elmanın özkütlesinden daha büyüktür. III. Sirkeli suyun özkütlesi elmanın özkütlesinden daha büyüktür. yargılarından hangileri doğrudur?",
+        "soruGorseli": "/data/fenimages/3.png",
+        "siklar": [
+            {
+                "id": "A",
+                "text": "Yalnız I"
+            },
+            {
+                "id": "B",
+                "text": "Yalnız II"
+            },
+            {
+                "id": "C",
+                "text": "I ve II"
+            },
+            {
+                "id": "D",
+                "text": "I ve III"
+            },
+            {
+                "id": "E",
+                "text": "II ve III"
+            }
+        ],
+        "dogruCevap": "D"
+    },
+    {
+        "id": "4",
+        "ders": "Fizik",
+        "konu": "Isı ve Sıcaklık",
+        "soruMetni": "İçinde homojen meyve suyu bulunan kutudan bir çay bardağına ve hacimce çay bardağından daha büyük olan bir su bardağına, bardakları tamamen dolduracak biçimde saf meyve suyu konmuştur. Hem bardaklar hem de içlerindeki meyve suyu oda sıcaklığındadır. Bardakların ısı sığası ihmal edildiğine göre yalıtılmış ortamda bulunan çay bardağındaki ve su bardağındaki meyve suyu ile ilgili; I. Her ikisine de 100 J ısı verilirse çay bardağındaki meyve suyunun sıcaklığı daha yüksek olur. II. Her ikisinin de öz ısısı aynıdır. III. Çay bardağındaki meyve suyunun ısı sığası daha büyüktür. yargılarından hangileri doğrudur?",
+        "soruGorseli": "/data/fenimages/4.png",
+        "siklar": [
+            {
+                "id": "A",
+                "text": "Yalnız I"
+            },
+            {
+                "id": "B",
+                "text": "Yalnız II"
+            },
+            {
+                "id": "C",
+                "text": "Yalnız III"
+            },
+            {
+                "id": "D",
+                "text": "I ve II"
+            },
+            {
+                "id": "E",
+                "text": "II ve III"
+            }
+        ],
+        "dogruCevap": "D"
+    },
+    {
+        "id": "5",
+        "ders": "Fizik",
+        "konu": "Elektrostatik",
+        "soruMetni": "Başlangıçta elektriksel olarak nötr olduğu bilinen Ayşe, Ezgi ve Seda; öğretmenlerinin vermiş olduğu ödev gereğince kendilerini elektrik yüklü hâle getirmek için aşağıdaki işlemleri yapmışlardır: Ayşe: Halı üzerinde ayaklarını sürtüp halıdan elektron alarak yürümüştür. Ezgi: Çalışmakta olan Van de Graff jeneratörüne bir süre dokunmuş ve elektron kaybederek saçları havaya kalkmıştır. Seda: Kazağını hızlı bir şekilde çıkarırken elektronların kazağa geçmesi sonucu kolundaki tüyler diken diken olmuştur. Buna göre hangi öğrenciler yaptıkları işlemlerden hemen sonra negatif yüklü hâle gelmiştir?",
+        "soruGorseli": "/data/fenimages/5.png",
+        "siklar": [
+            {
+                "id": "A",
+                "text": "Yalnız Ayşe"
+            },
+            {
+                "id": "B",
+                "text": "Yalnız Ezgi"
+            },
+            {
+                "id": "C",
+                "text": "Yalnız Seda"
+            },
+            {
+                "id": "D",
+                "text": "Ayşe ve Seda"
+            },
+            {
+                "id": "E",
+                "text": "Ezgi ve Seda"
+            }
+        ],
+        "dogruCevap": "A"
+    },
+    {
+        "id": "6",
+        "ders": "Fizik",
+        "konu": "Dalgalar",
+        "soruMetni": "İçinde 7 cm derinliğinde su bulunan bir dalga leğenine su yüzeyi durgunken damlalık ile belli bir yükseklikten ve eşit zaman aralıklarında birer damla su damlatılarak çembersel su dalgaları oluşturulmaktadır. Dalga leğenindeki belli sabit bir noktadaki suyun yüksekliğinin zamana bağlı değişim grafiği şekildeki gibi çizilmiştir. Bu deney, damlalık daha yüksekten su damlatacak ancak diğer tüm koşullar aynı kalacak biçimde tekrarlanırsa oluşan dalganın genliği ve periyodu ile ilgili aşağıdakilerden hangisi birlikte doğru olabilir?",
+        "soruGorseli": "/data/fenimages/6.png",
+        "siklar": [
+            {
+                "id": "A",
+                "text": "Genlik: 3, Periyot: 2"
+            },
+            {
+                "id": "B",
+                "text": "Genlik: 2, Periyot: 2"
+            },
+            {
+                "id": "C",
+                "text": "Genlik: 3, Periyot: 3"
+            },
+            {
+                "id": "D",
+                "text": "Genlik: 4, Periyot: 1"
+            },
+            {
+                "id": "E",
+                "text": "Genlik: 2, Periyot: 4"
+            }
+        ],
+        "dogruCevap": "A"
+    },
+    {
+        "id": "7",
+        "ders": "Fizik",
+        "konu": "Optik",
+        "soruMetni": "Dalış eğitmeni Burak, eğitim teknesinde şekildeki gibi ayakta durmaktadır. Öğrencisi Mert ise dibi rahatlıkla görülen bir denizin içinde şekildeki gibi durgundur. Burak, B noktasından; Mert, M noktasından birbirlerine bakmaktadır. Deniz suyunun kırılma indisinin havanınkinden büyük olduğu bilindiğine göre Burak’ın ve Mert’in birbirlerini gördükleri konumlar ile ilgili aşağıdakilerden hangisi doğru olabilir?",
+        "soruGorseli": "/data/fenimages/7.png",
+        "siklar": [
+            {
+                "id": "A",
+                "text": "Burak’ın Mert’i gördüğü konum: M’nin aşağısı - Mert’in Burak’ı gördüğü konum: B’nin aşağısı"
+            },
+            {
+                "id": "B",
+                "text": "Burak’ın Mert’i gördüğü konum: M’nin bulunduğu konum - Mert’in Burak’ı gördüğü konum: B’nin aşağısı"
+            },
+            {
+                "id": "C",
+                "text": "Burak’ın Mert’i gördüğü konum: M’nin yukarısı - Mert’in Burak’ı gördüğü konum: B’nin bulunduğu konum"
+            },
+            {
+                "id": "D",
+                "text": "Burak’ın Mert’i gördüğü konum: M’nin aşağısı - Mert’in Burak’ı gördüğü konum: B’nin yukarısı"
+            },
+            {
+                "id": "E",
+                "text": "Burak’ın Mert’i gördüğü konum: M’nin yukarısı - Mert’in Burak’ı gördüğü konum: B’nin yukarısı"
+            }
+        ],
+        "dogruCevap": "E"
+    },
+    {
+        "id": "8",
+        "ders": "Kimya",
+        "konu": "Kimya Bilimi",
+        "soruMetni": "X ve Y maddeleriyle ilgili aşağıdaki bilgiler verilmektedir: X maddesi tek tür atom içerir. Y maddesi kimyasal yöntemlerle iki farklı saf maddeye ayrıştırılabilir. Buna göre X ve Y maddeleri aşağıdakilerden hangisi olabilir?",
+        "soruGorseli": "/data/fenimages/8.png",
+        "siklar": [
+            {
+                "id": "A",
+                "text": "X: N2, Y: F2"
+            },
+            {
+                "id": "B",
+                "text": "X: O2, Y: NH3"
+            },
+            {
+                "id": "C",
+                "text": "X: HCl, Y: P4"
+            },
+            {
+                "id": "D",
+                "text": "X: Mg, Y: Cl2"
+            },
+            {
+                "id": "E",
+                "text": "X: NaCl, Y: HCl"
+            }
+        ],
+        "dogruCevap": "B"
+    },
+    {
+        "id": "9",
+        "ders": "Kimya",
+        "konu": "Periyodik Sistem",
+        "soruMetni": "4X, 12Y ve 19Z elementleri ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+        "soruGorseli": "/data/fenimages/9.png",
+        "siklar": [
+            {
+                "id": "A",
+                "text": "X ve Y elementleri periyodik sistemde aynı periyotta bulunur."
+            },
+            {
+                "id": "B",
+                "text": "X ve Z element atomlarının değerlik elektron sayıları eşittir."
+            },
+            {
+                "id": "C",
+                "text": "Z element atomunun yarıçapı, Y element atomunun yarıçapından küçüktür."
+            },
+            {
+                "id": "D",
+                "text": "Üç element de metal olarak sınıflandırılır."
+            },
+            {
+                "id": "E",
+                "text": "Y ve Z elementleri periyodik sistemde aynı grupta bulunur."
+            }
+        ],
+        "dogruCevap": "B"
+    },
+    {
+        "id": "10",
+        "ders": "Kimya",
+        "konu": "Kimyasal Türler Arası Etkileşimler",
+        "soruMetni": "Kimyasal formülü X2, Y2, XY ve X2Z olan maddelerin kendi molekülleri arasındaki bazı zayıf etkileşim türleri ve normal kaynama noktaları verilmiştir. Bu maddelerin H, O ve Cl elementlerinden oluştuğu bilindiğine göre X, Y ve Z aşağıdakilerin hangisinde doğru verilmiştir? (1H, 8O, 17Cl)",
+        "soruGorseli": "/data/fenimages/10.png",
+        "siklar": [
+            {
+                "id": "A",
+                "text": "X: Cl, Y: H, Z: O"
+            },
+            {
+                "id": "B",
+                "text": "X: O, Y: H, Z: Cl"
+            },
+            {
+                "id": "C",
+                "text": "X: H, Y: Cl, Z: O"
+            },
+            {
+                "id": "D",
+                "text": "X: Cl, Y: O, Z: H"
+            },
+            {
+                "id": "E",
+                "text": "X: H, Y: O, Z: Cl"
+            }
+        ],
+        "dogruCevap": "C"
+    },
+    {
+        "id": "11",
+        "ders": "Kimya",
+        "konu": "Maddenin Halleri",
+        "soruMetni": "Gliserinin sıcaklığı T1, etilen glikolün sıcaklığı T2 ve suyun sıcaklığı T3 olduğunda her üç sıvının viskozite değeri birbirine eşit olmaktadır. T1 > T2 > T3 şeklindedir. Buna göre aynı şartlarda; I. Suyun akmaya karşı gösterdiği direnç etilen glikolünkinden küçüktür. II. Gliserinin viskozitesi etilen glikolünkinden büyüktür. III. Tanecikler arasındaki etkileşim kuvveti en büyük olan sıvı sudur. ifadelerinden hangileri doğrudur?",
+        "soruGorseli": "/data/fenimages/11.png",
+        "siklar": [
+            {
+                "id": "A",
+                "text": "Yalnız I"
+            },
+            {
+                "id": "B",
+                "text": "Yalnız III"
+            },
+            {
+                "id": "C",
+                "text": "I ve II"
+            },
+            {
+                "id": "D",
+                "text": "II ve III"
+            },
+            {
+                "id": "E",
+                "text": "I, II ve III"
+            }
+        ],
+        "dogruCevap": "C"
+    },
+    {
+        "id": "12",
+        "ders": "Kimya",
+        "konu": "Kimyasal Hesaplamalar",
+        "soruMetni": "72 g H2O’nun aşağıdaki tepkimeye göre ayrışması sonucunda H2 ve O2 gazlarından oluşan karışımın normal şartlardaki hacmi 67,2 L’dir. 2H2O(s) -> 2H2(g) + O2(g). Bu tepkimeyle ilgili aşağıdakilerden hangisi doğrudur? (H2O = 18 g/mol)",
+        "soruGorseli": "/data/fenimages/12.png",
+        "siklar": [
+            {
+                "id": "A",
+                "text": "Tepkime %50 verimle gerçekleşmiştir."
+            },
+            {
+                "id": "B",
+                "text": "4 mol H2(g) oluşmuştur."
+            },
+            {
+                "id": "C",
+                "text": "2 mol O2(g) oluşmuştur."
+            },
+            {
+                "id": "D",
+                "text": "18 g H2O(s) tepkimeye girmeden kalmıştır."
+            },
+            {
+                "id": "E",
+                "text": "3 mol H2O(s) tepkimeye girmiştir."
+            }
+        ],
+        "dogruCevap": "A"
+    },
+    {
+        "id": "13",
+        "ders": "Kimya",
+        "konu": "Karışımlar",
+        "soruMetni": "Donma noktası alçalmasıyla ilgili yapılan bir deneyde uçucu olmayan ve suda tamamen çözünebilen saf K ve L maddelerinin belirli miktarı ayrı kaplarda suda çözünüyor. Aynı ortamda çözeltilerin ve saf suyun donmaya başladığı sıcaklıklar ölçülüyor. Buna göre; I. K sulu çözeltisine su ilave edilirse çözelti -1,86 °C’den daha düşük bir sıcaklıkta donmaya başlar. II. L sulu çözeltisindeki çözünen türlerin derişimi K sulu çözeltisindekinden fazladır. III. L sulu çözeltisine bir miktar L maddesi ilave edilip tamamı çözünürse çözeltinin donmaya başladığı sıcaklık yükselir. ifadelerinden hangileri doğrudur?",
+        "soruGorseli": "/data/fenimages/13.png",
+        "siklar": [
+            {
+                "id": "A",
+                "text": "Yalnız I"
+            },
+            {
+                "id": "B",
+                "text": "Yalnız II"
+            },
+            {
+                "id": "C",
+                "text": "I ve III"
+            },
+            {
+                "id": "D",
+                "text": "II ve III"
+            },
+            {
+                "id": "E",
+                "text": "I, II ve III"
+            }
+        ],
+        "dogruCevap": "B"
+    },
+    {
+        "id": "14",
+        "ders": "Kimya",
+        "konu": "Asitler, Bazlar ve Tuzlar",
+        "soruMetni": "İki metalden oluşan bir alaşım hem derişik HCl(suda) çözeltisiyle hem de derişik NaOH(suda) çözeltisiyle ayrı ayrı tepkimeye girdiğinde H2 gazı açığa çıkıyor. Bu alaşımı oluşturan metal çifti aşağıdakilerden hangisi olabilir?",
+        "soruGorseli": "/data/fenimages/14.png",
+        "siklar": [
+            {
+                "id": "A",
+                "text": "Au - Cu"
+            },
+            {
+                "id": "B",
+                "text": "Ag - Cu"
+            },
+            {
+                "id": "C",
+                "text": "Cu - Sn"
+            },
+            {
+                "id": "D",
+                "text": "Ag - Hg"
+            },
+            {
+                "id": "E",
+                "text": "Au - Pt"
+            }
+        ],
+        "dogruCevap": "C"
+    },
+    {
+        "id": "15",
+        "ders": "Biyoloji",
+        "konu": "Hücre Zarı",
+        "soruMetni": "Aşağıda hücre zarından bir kesit şematize edilmiştir. Şekildeki numaralanmış kısımlarla ilgili aşağıdakilerden hangisi yanlıştır?",
+        "soruGorseli": "/data/fenimages/15.png",
+        "siklar": [
+            {
+                "id": "A",
+                "text": "I, glikoprotein olup hücreye özgüllük kazandırır."
+            },
+            {
+                "id": "B",
+                "text": "II, kolesterol olup hücre zarına dayanıklılık kazandırır."
+            },
+            {
+                "id": "C",
+                "text": "III, taşıyıcı protein olup aktif taşımada işlev görebilir."
+            },
+            {
+                "id": "D",
+                "text": "IV, kanal proteini olup kolaylaştırılmış difüzyonda işlev görür."
+            },
+            {
+                "id": "E",
+                "text": "V, lipoprotein olup reseptör olarak işlev görür."
+            }
+        ],
+        "dogruCevap": "E"
+    },
+    {
+        "id": "16",
+        "ders": "Biyoloji",
+        "konu": "Canlıların Ortak Özellikleri",
+        "soruMetni": "Aşağıdakilerden hangisi tüm canlıların ortak özelliği değildir?",
+        "soruGorseli": "/data/fenimages/16.png",
+        "siklar": [
+            {
+                "id": "A",
+                "text": "Tek bir hücre veya hücrelerden meydana gelmiş olma"
+            },
+            {
+                "id": "B",
+                "text": "Enerji kullanma"
+            },
+            {
+                "id": "C",
+                "text": "Oksijen kullanma"
+            },
+            {
+                "id": "D",
+                "text": "Uyarılara tepki verme"
+            },
+            {
+                "id": "E",
+                "text": "Kalıtsal materyal içerme"
+            }
+        ],
+        "dogruCevap": "C"
+    },
+    {
+        "id": "17",
+        "ders": "Biyoloji",
+        "konu": "Canlılar Dünyası",
+        "soruMetni": "Bakterilerle ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+        "soruGorseli": "/data/fenimages/17.png",
+        "siklar": [
+            {
+                "id": "A",
+                "text": "Bazı bakterilerde endositoz görülebilir."
+            },
+            {
+                "id": "B",
+                "text": "Bazı bakteriler K vitamini sentezleyebilir."
+            },
+            {
+                "id": "C",
+                "text": "Bazı bakteriler selülozu sindiren enzimler üretebilir."
+            },
+            {
+                "id": "D",
+                "text": "Bakteriler genellikle hücre duvarına sahiptir."
+            },
+            {
+                "id": "E",
+                "text": "Bazı bakteriler fotosentez yapabilir."
+            }
+        ],
+        "dogruCevap": "A"
+    },
+    {
+        "id": "18",
+        "ders": "Biyoloji",
+        "konu": "Hücre Bölünmeleri",
+        "soruMetni": "Bir bitki hücresindeki mitozla ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+        "soruGorseli": "/data/fenimages/18.png",
+        "siklar": [
+            {
+                "id": "A",
+                "text": "Profaz evresinde DNA replikasyonu gerçekleşir."
+            },
+            {
+                "id": "B",
+                "text": "Profaz evresinde bir çift sentrozom oluşur."
+            },
+            {
+                "id": "C",
+                "text": "Kromozomlar, anafaz evresinde ekvatoral düzlemde sıralanır."
+            },
+            {
+                "id": "D",
+                "text": "Sitokinez, hücre plağı oluşumuyla gerçekleşir."
+            },
+            {
+                "id": "E",
+                "text": "Homolog kromozomlar metafaz evresinde kutuplara çekilir."
+            }
+        ],
+        "dogruCevap": "D"
+    },
+    {
+        "id": "19",
+        "ders": "Biyoloji",
+        "konu": "Kalıtım",
+        "soruMetni": "Aşağıdaki soyağacında otozomal çekinik bir özelliğin bir ailedeki kalıtımı verilmiştir. Buna göre; I. 1 numaralı bireyin genotipinde bu özellikten sorumlu alel bulunur. II. 3 ve 4 numaralı bireylerin bu evliliğinden doğabilecek tüm çocukların genotipleri heterozigot olur. III. 5 ve 6 numaralı bireylerin bu evliliğinden doğabilecek tüm çocukların genotiplerinde bu özellikten sorumlu alel bulunur. ifadelerinden hangileri kesinlikle doğrudur?",
+        "soruGorseli": "/data/fenimages/19.png",
+        "siklar": [
+            {
+                "id": "A",
+                "text": "Yalnız I"
+            },
+            {
+                "id": "B",
+                "text": "Yalnız II"
+            },
+            {
+                "id": "C",
+                "text": "I ve III"
+            },
+            {
+                "id": "D",
+                "text": "II ve III"
+            },
+            {
+                "id": "E",
+                "text": "I, II ve III"
+            }
+        ],
+        "dogruCevap": "C"
+    },
+    {
+        "id": "20",
+        "ders": "Biyoloji",
+        "konu": "Ekosistem Ekolojisi",
+        "soruMetni": "Aşağıdakilerden hangisinin, biyolojik çeşitliliğin korunmasına katkı sağlaması beklenmez?",
+        "soruGorseli": "/data/fenimages/20.png",
+        "siklar": [
+            {
+                "id": "A",
+                "text": "Tarım ilaçlarının kullanımının azaltılmasının"
+            },
+            {
+                "id": "B",
+                "text": "Kontrolsüz avcılığın yasaklanmasının"
+            },
+            {
+                "id": "C",
+                "text": "Geri dönüşümün teşvik edilmesinin"
+            },
+            {
+                "id": "D",
+                "text": "Endemik türlerin korunmasının"
+            },
+            {
+                "id": "E",
+                "text": "Sazlık ve bataklık alanların kurutulmasının"
+            }
+        ],
+        "dogruCevap": "E"
+    },
+    {
+        "id": "21",
+        "ders": "Fizik",
+        "konu": "Madde ve Özellikleri",
+        "soruMetni": "Süsleme sanatlarından biri olan ebru, ebru teknesinde yer alan yoğunlaştırılmış su üzerinde yüzen toprak ve toz boyalarla resim ve desen oluşturma sanatıdır. Çiçeği kırmızı ve gövdesi yeşil renkli olan şekildeki gibi bir lale resmi oluşturmak amacıyla kullanılması planlanan su ve boyaların kütle-hacim grafiği verilmiştir. Şekildeki lale resmini oluşturabilmek için ebru teknesinde; I. Yalnızca A suyu kullanılabilir. II. Yalnızca B suyu kullanılabilir. III. A ve B sularından elde edilen bir karışım kullanılabilir. yargılarından hangileri doğrudur?",
+        "soruGorseli": "/data/fenimages/21.png",
+        "siklar": [
+            {
+                "id": "A",
+                "text": "Yalnız I"
+            },
+            {
+                "id": "B",
+                "text": "Yalnız II"
+            },
+            {
+                "id": "C",
+                "text": "Yalnız III"
+            },
+            {
+                "id": "D",
+                "text": "I ve II"
+            },
+            {
+                "id": "E",
+                "text": "I ve III"
+            }
+        ],
+        "dogruCevap": "B"
+    },
+    {
+        "id": "22",
+        "ders": "Fizik",
+        "konu": "Kuvvet ve Hareket",
+        "soruMetni": "Farklı malzemeden yapılmış m, 2m ve 4m kütleli K, L ve M blokları yatay olarak ayrı ayrı uygulanan aynı F kuvvetinin etkisi altında yatay beton zemin üzerinde hareketsiz durmaktadır. Bloklar ile beton zemin arasındaki statik sürtünme katsayısının K bloğu için 1, L bloğu için 0,5 ve M bloğu için ise 0,8 olduğu bilinmektedir. F kuvvetine rağmen hareket etmeyen K, L ve M blokları ile yüzey arasında oluşan statik sürtünme kuvvetleri fK, fL ve fM lerin büyüklük sıralaması aşağıdakilerden hangisidir?",
+        "soruGorseli": "/data/fenimages/22.png",
+        "siklar": [
+            {
+                "id": "A",
+                "text": "fK = fL = fM"
+            },
+            {
+                "id": "B",
+                "text": "fK > fL > fM"
+            },
+            {
+                "id": "C",
+                "text": "fK < fL < fM"
+            },
+            {
+                "id": "D",
+                "text": "fK = fL < fM"
+            },
+            {
+                "id": "E",
+                "text": "fK = fL > fM"
+            }
+        ],
+        "dogruCevap": "A"
+    },
+    {
+        "id": "23",
+        "ders": "Fizik",
+        "konu": "Kaldırma Kuvveti",
+        "soruMetni": "Altay; içinde su bulunan yatay zemindeki bir kaba hacimleri birbirine eşit, her biri içi dolu küre şeklindeki alüminyum, demir ve tahtadan yapılmış üç topu bıraktığında ilk ikisinin batarken tahtanın yüzdüğünü gözlemliyor. Demirin özkütlesi alüminyumun özkütlesinden büyük olduğuna göre; I. Demir ve alüminyum topa, suyun uyguladığı kaldırma kuvveti eşit büyüklüktedir. II. Tahta topa, ağırlığına eşit büyüklükte kaldırma kuvveti etki eder. III. Tahta top diğerlerinden daha fazla hacimde suyun yerini değiştirir. yargılarından hangileri doğrudur?",
+        "soruGorseli": "/data/fenimages/23.png",
+        "siklar": [
+            {
+                "id": "A",
+                "text": "Yalnız I"
+            },
+            {
+                "id": "B",
+                "text": "Yalnız II"
+            },
+            {
+                "id": "C",
+                "text": "Yalnız III"
+            },
+            {
+                "id": "D",
+                "text": "I ve II"
+            },
+            {
+                "id": "E",
+                "text": "II ve III"
+            }
+        ],
+        "dogruCevap": "D"
+    },
+    {
+        "id": "24",
+        "ders": "Fizik",
+        "konu": "Isı ve Sıcaklık",
+        "soruMetni": "Ahsen; marketten aldığı ve oda sıcaklığında (25°C) bulunan birer kutu süt, peynir ve zeytini içinin sıcaklığı 4°C olan dış ortamdan ısıca yalıtılmış bir buzdolabına koyduğunda elektrikler kesiliyor. Elektrikler kesilmiş hâlde kapağı kapalı olan buzdolabındaki ürünleri birbirleriyle ısı alışverişi sona erene kadar yeterince bekletiyor. Isı alışverişi kesildiğinde; I. Buzdolabının içinin sıcaklığı azalmıştır. II. Süt, peynir ve zeytinin son sıcaklıkları birbirine eşittir. III. Süt, peynir ve zeytin ortama aynı miktar ısı vermiştir. yargılarından hangileri kesinlikle doğrudur?",
+        "soruGorseli": "/data/fenimages/24.png",
+        "siklar": [
+            {
+                "id": "A",
+                "text": "Yalnız I"
+            },
+            {
+                "id": "B",
+                "text": "Yalnız II"
+            },
+            {
+                "id": "C",
+                "text": "Yalnız III"
+            },
+            {
+                "id": "D",
+                "text": "I ve II"
+            },
+            {
+                "id": "E",
+                "text": "II ve III"
+            }
+        ],
+        "dogruCevap": "B"
+    },
+    {
+        "id": "25",
+        "ders": "Fizik",
+        "konu": "Elektrik",
+        "soruMetni": "A, B ve C iletken tellerinin uçları arasındaki potansiyel farklar ve üzerlerinden geçen akımı gösteren grafik verilmiştir. Bu teller kesilmeden ve şekilleri değiştirilmeden kendileri ile aynı harfi taşıyan A, B ve C ampullerinin yapımında flaman olarak kullanılmıştır. Bu ampuller, iç direnci önemsiz bir üreteç ve bağlantı kabloları ile şekildeki elektrik devresi kurulmuştur. A, B ve C ampullerinin sırasıyla, uçları arasındaki VA, VB, VC potansiyel farkları ve PA, PB, PC birim zamanda harcadıkları elektrik enerjileri arasındaki ilişki aşağıdakilerden hangisidir?",
+        "soruGorseli": "/data/fenimages/25.png",
+        "siklar": [
+            {
+                "id": "A",
+                "text": "VA > VB > VC ve PA > PB > PC"
+            },
+            {
+                "id": "B",
+                "text": "VA > VB > VC ve PA < PB < PC"
+            },
+            {
+                "id": "C",
+                "text": "VA < VB < VC ve PA > PB > PC"
+            },
+            {
+                "id": "D",
+                "text": "VA = VB = VC ve PA = PB = PC"
+            },
+            {
+                "id": "E",
+                "text": "VA = VB = VC ve PA < PB < PC"
+            }
+        ],
+        "dogruCevap": "E"
+    },
+    {
+        "id": "26",
+        "ders": "Fizik",
+        "konu": "Dalgalar",
+        "soruMetni": "Yeterince uzun ve gergin ideal bir yay üzerinde oluşturulan bir dalganın t anındaki görüntüsü ile dalganın x doğrultulu ilerleme yönü şekildeki gibidir. Buna göre yay üzerinde bulunan K, L ve M noktalarının titreşim yönleri aşağıdakilerin hangisinde doğru verilmiştir?",
+        "soruGorseli": "/data/fenimages/26.png",
+        "siklar": [
+            {
+                "id": "A",
+                "text": "K: +y, L: -y, M: +y"
+            },
+            {
+                "id": "B",
+                "text": "K: -y, L: +y, M: -y"
+            },
+            {
+                "id": "C",
+                "text": "K: +y, L: -y, M: -y"
+            },
+            {
+                "id": "D",
+                "text": "K: -y, L: +y, M: +y"
+            },
+            {
+                "id": "E",
+                "text": "K: -y, L: -y, M: -y"
+            }
+        ],
+        "dogruCevap": "A"
+    },
+    {
+        "id": "27",
+        "ders": "Fizik",
+        "konu": "Optik",
+        "soruMetni": "Aşağıdaki şekilde asal eksenleri çakışık çukur ayna, yakınsak mercek ve S ışık kaynağından oluşan bir düzenek görülmektedir. Aynanın odak noktasında bulunan ışık kaynağından yayılan tek renkli kırmızı ışık, önce aynadan yansıyıp daha sonra mercekte kırılarak asal eksen üzerindeki K noktasında toplanacak şekilde bir yol izlemektedir. Bu sistemde aynanın odak noktasında bulunan ışık kaynağından tek renkli mavi ışık yayılsaydı ışık aynadan yansıyıp mercekten geçtikten sonra asal eksenin neresinde toplanacak şekilde kırılırdı?",
+        "soruGorseli": "/data/fenimages/27.png",
+        "siklar": [
+            {
+                "id": "A",
+                "text": "F noktasında"
+            },
+            {
+                "id": "B",
+                "text": "T noktasında"
+            },
+            {
+                "id": "C",
+                "text": "K noktasında"
+            },
+            {
+                "id": "D",
+                "text": "T - K noktaları arasında"
+            },
+            {
+                "id": "E",
+                "text": "F - T noktaları arasında"
+            }
+        ],
+        "dogruCevap": "E"
+    },
+    {
+        "id": "28",
+        "ders": "Kimya",
+        "konu": "Kimya Laboratuvarı",
+        "soruMetni": "Bir kap içinde derişik NaOH sulu çözeltisi bulunuyor. Bu çözeltiden X cam malzemesi kullanılarak 5 mL alınıyor ve Y cam malzemesi içine konuluyor. Daha sonra saf su ile hacim 1 L’ye tamamlanarak daha seyreltik bir çözelti elde ediliyor. Buna göre çözeltinin hazırlanmasında kullanılan X ve Y malzemeleri aşağıdakilerden hangisinde doğru verilmiştir?",
+        "soruGorseli": "/data/fenimages/28.png",
+        "siklar": [
+            {
+                "id": "A",
+                "text": "X: Erlenmayer, Y: Büret"
+            },
+            {
+                "id": "B",
+                "text": "X: Pipet, Y: Balon joje"
+            },
+            {
+                "id": "C",
+                "text": "X: Balon joje, Y: Büret"
+            },
+            {
+                "id": "D",
+                "text": "X: Beherglas, Y: Pipet"
+            },
+            {
+                "id": "E",
+                "text": "X: Erlenmayer, Y: Huni"
+            }
+        ],
+        "dogruCevap": "B"
+    },
+    {
+        "id": "29",
+        "ders": "Kimya",
+        "konu": "Atom Modelleri",
+        "soruMetni": "Rutherford Atom Modeli’ne göre; I. Atomda pozitif yükler çekirdekte toplanmıştır. II. Atomda elektronlar orbitallerde bulunur. III. Atom hacminin büyük bir kısmı boşluktur. ifadelerinden hangileri doğrudur?",
+        "soruGorseli": "/data/fenimages/29.png",
+        "siklar": [
+            {
+                "id": "A",
+                "text": "Yalnız I"
+            },
+            {
+                "id": "B",
+                "text": "Yalnız II"
+            },
+            {
+                "id": "C",
+                "text": "I ve II"
+            },
+            {
+                "id": "D",
+                "text": "I ve III"
+            },
+            {
+                "id": "E",
+                "text": "II ve III"
+            }
+        ],
+        "dogruCevap": "D"
+    },
+    {
+        "id": "30",
+        "ders": "Kimya",
+        "konu": "Kimyasal Türler Arası Etkileşimler",
+        "soruMetni": "K ve L maddelerinin tanecikleri arasındaki etkileşimlerle ilgili bilgiler aşağıda verilmiştir: K’nin tanecikleri arasında sadece indüklenmiş dipol-indüklenmiş dipol etkileşimi vardır. L’nin tanecikleri arasında dipol-dipol etkileşimi vardır. Buna göre K ve L maddeleri aşağıdakilerden hangisi olabilir? (1H, 6C, 8O, 9F, 10Ne)",
+        "soruGorseli": "/data/fenimages/30.png",
+        "siklar": [
+            {
+                "id": "A",
+                "text": "K: CH4, L: F2"
+            },
+            {
+                "id": "B",
+                "text": "K: H2, L: O2"
+            },
+            {
+                "id": "C",
+                "text": "K: Ne, L: H2O"
+            },
+            {
+                "id": "D",
+                "text": "K: H2O, L: HF"
+            },
+            {
+                "id": "E",
+                "text": "K: HF, L: Ne"
+            }
+        ],
+        "dogruCevap": "C"
+    },
+    {
+        "id": "31",
+        "ders": "Kimya",
+        "konu": "Maddenin Halleri",
+        "soruMetni": "Sıvı hâldeki etanol ile ilgili; I. Açık bir kapta her sıcaklıkta buharlaşır. II. Aynı koşullarda farklı yüzey alanına sahip eşit kütleli iki etanol örneğinin buharlaşma hızları aynıdır. III. Etanolün denge buhar basıncı, içinde bulunduğu kabın hacmine bağlıdır. ifadelerinden hangileri doğrudur?",
+        "soruGorseli": "/data/fenimages/31.png",
+        "siklar": [
+            {
+                "id": "A",
+                "text": "Yalnız I"
+            },
+            {
+                "id": "B",
+                "text": "Yalnız II"
+            },
+            {
+                "id": "C",
+                "text": "Yalnız III"
+            },
+            {
+                "id": "D",
+                "text": "I ve III"
+            },
+            {
+                "id": "E",
+                "text": "II ve III"
+            }
+        ],
+        "dogruCevap": "A"
+    },
+    {
+        "id": "32",
+        "ders": "Kimya",
+        "konu": "Mol Kavramı",
+        "soruMetni": "Aşağıdaki çizelgede bazı gaz örneklerine ait bilgiler ve bu gazlardaki oksijen atomu sayıları K, L ve M harfleriyle temsil edilecek şekilde verilmiştir. Buna göre K, L ve M arasındaki ilişki aşağıdakilerin hangisinde doğru verilmiştir? (Gazların ideal gaz olarak davrandığı varsayılacaktır. N2O = 44 g/mol, Avogadro sayısı (NA) = 6,02 x 10^23)",
+        "soruGorseli": "/data/fenimages/32.png",
+        "siklar": [
+            {
+                "id": "A",
+                "text": "K > L > M"
+            },
+            {
+                "id": "B",
+                "text": "K > M > L"
+            },
+            {
+                "id": "C",
+                "text": "L > K > M"
+            },
+            {
+                "id": "D",
+                "text": "M > K > L"
+            },
+            {
+                "id": "E",
+                "text": "M > L > K"
+            }
+        ],
+        "dogruCevap": "E"
+    },
+    {
+        "id": "33",
+        "ders": "Kimya",
+        "konu": "Karışımlar",
+        "soruMetni": "Belirli bir sıcaklıkta, 80 gram tuz ile 120 gram su karıştırılıyor. Daha fazla çözünme olmayıncaya kadar beklendiğinde tuzun 40 gramının, kabın dibinde çözünmeden kaldığı gözlemleniyor. Buna göre çözeltide tuzun kütlece yüzde derişimi kaçtır? (Suyun buharlaşmadığı varsayılacaktır.)",
+        "soruGorseli": "/data/fenimages/33.png",
+        "siklar": [
+            {
+                "id": "A",
+                "text": "20"
+            },
+            {
+                "id": "B",
+                "text": "25"
+            },
+            {
+                "id": "C",
+                "text": "30"
+            },
+            {
+                "id": "D",
+                "text": "35"
+            },
+            {
+                "id": "E",
+                "text": "40"
+            }
+        ],
+        "dogruCevap": "B"
+    },
+    {
+        "id": "34",
+        "ders": "Kimya",
+        "konu": "Asitler ve Bazlar",
+        "soruMetni": "Hidrojen florür (HF), standart şartlarda gaz hâlde bulunan ve suda çözünebilen bir maddedir. Hidrojen florürün sulu çözeltisi ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+        "soruGorseli": "/data/fenimages/34.png",
+        "siklar": [
+            {
+                "id": "A",
+                "text": "Cam yüzeyleri aşındırır."
+            },
+            {
+                "id": "B",
+                "text": "Sulu NaOH çözeltisi ile tepkimesinden tuz ve su oluşur."
+            },
+            {
+                "id": "C",
+                "text": "Mavi turnusol kâğıdının rengini kırmızıya çevirir."
+            },
+            {
+                "id": "D",
+                "text": "Aktif metallerle tepkimeye girerek H2 gazı açığa çıkarır."
+            },
+            {
+                "id": "E",
+                "text": "25°C’de pH değeri 7’den büyüktür."
+            }
+        ],
+        "dogruCevap": "E"
+    },
+    {
+        "id": "35",
+        "ders": "Biyoloji",
+        "konu": "Hücre",
+        "soruMetni": "Hücre çekirdeği ile ilgili; I. İnsandaki olgun vücut hücrelerinin çekirdek sayısı aynıdır. II. İki katlı bir zar tarafından kuşatılmıştır. III. Tüm hücreler yaşamları boyunca çekirdeğe sahiptir. ifadelerinden hangileri doğrudur?",
+        "soruGorseli": "/data/fenimages/35.png",
+        "siklar": [
+            {
+                "id": "A",
+                "text": "Yalnız I"
+            },
+            {
+                "id": "B",
+                "text": "Yalnız II"
+            },
+            {
+                "id": "C",
+                "text": "Yalnız III"
+            },
+            {
+                "id": "D",
+                "text": "I ve II"
+            },
+            {
+                "id": "E",
+                "text": "II ve III"
+            }
+        ],
+        "dogruCevap": "B"
+    },
+    {
+        "id": "36",
+        "ders": "Biyoloji",
+        "konu": "Canlıların Temel Bileşenleri",
+        "soruMetni": "Aşağıdaki organik moleküllerden hangisi bir polimer değildir?",
+        "soruGorseli": "/data/fenimages/36.png",
+        "siklar": [
+            {
+                "id": "A",
+                "text": "Glikojen"
+            },
+            {
+                "id": "B",
+                "text": "Kitin"
+            },
+            {
+                "id": "C",
+                "text": "Nükleik asit"
+            },
+            {
+                "id": "D",
+                "text": "Trigliserit"
+            },
+            {
+                "id": "E",
+                "text": "Protein"
+            }
+        ],
+        "dogruCevap": "D"
+    },
+    {
+        "id": "37",
+        "ders": "Biyoloji",
+        "konu": "Sınıflandırma",
+        "soruMetni": "Canlıların sınıflandırılmasında en üst kategoriden alt kategorilere doğru gidildikçe aşağıdakilerden hangisinin görülmesi beklenmez?",
+        "soruGorseli": "/data/fenimages/37.png",
+        "siklar": [
+            {
+                "id": "A",
+                "text": "Taksonlar arasındaki ortak özellikler azalır."
+            },
+            {
+                "id": "B",
+                "text": "Taksonlar arasındaki akrabalık derecesi artar."
+            },
+            {
+                "id": "C",
+                "text": "Birey sayısı azalır."
+            },
+            {
+                "id": "D",
+                "text": "Taksonlar arasındaki protein benzerliği artar."
+            },
+            {
+                "id": "E",
+                "text": "Canlı çeşitliliği azalır."
+            }
+        ],
+        "dogruCevap": "A"
+    },
+    {
+        "id": "38",
+        "ders": "Biyoloji",
+        "konu": "Üreme",
+        "soruMetni": "Aşağıdakilerden hangisi eşeysiz üreme ile gerçekleşmez?",
+        "soruGorseli": "/data/fenimages/38.png",
+        "siklar": [
+            {
+                "id": "A",
+                "text": "Laktik asit bakterilerinin çoğalması"
+            },
+            {
+                "id": "B",
+                "text": "Kara yosunlarında sporla yeni bireylerin oluşması"
+            },
+            {
+                "id": "C",
+                "text": "Deniz yıldızının kopan kolundan yeni bir birey oluşması"
+            },
+            {
+                "id": "D",
+                "text": "Hidralarda tomurcuklanma ile yeni bir bireyin oluşması"
+            },
+            {
+                "id": "E",
+                "text": "Bal arılarında kraliçe arının oluşumu"
+            }
+        ],
+        "dogruCevap": "E"
+    },
+    {
+        "id": "39",
+        "ders": "Biyoloji",
+        "konu": "Kalıtım",
+        "soruMetni": "Hemofili, X kromozomu üzerindeki çekinik bir alel tarafından kalıtılan bir hastalıktır. Aşağıda bu hastalığın bir ailedeki kalıtımı gösterilmiştir. Buna göre 1 ve 2 numaralı bireylerin evliliğinden doğacak çocuğun hemofili olma olasılığı kaçtır?",
+        "soruGorseli": "/data/fenimages/39.png",
+        "siklar": [
+            {
+                "id": "A",
+                "text": "1/16"
+            },
+            {
+                "id": "B",
+                "text": "1/8"
+            },
+            {
+                "id": "C",
+                "text": "1/4"
+            },
+            {
+                "id": "D",
+                "text": "1/2"
+            },
+            {
+                "id": "E",
+                "text": "1"
+            }
+        ],
+        "dogruCevap": "B"
+    },
+    {
+        "id": "40",
+        "ders": "Biyoloji",
+        "konu": "Ekosistem Ekolojisi",
+        "soruMetni": "Şekilde farklı besin zincirlerinin bir araya gelerek oluşturduğu bir besin ağı verilmiştir. Bu besin ağı ile ilgili aşağıdakilerden hangisi söylenemez?",
+        "soruGorseli": "/data/fenimages/40.png",
+        "siklar": [
+            {
+                "id": "A",
+                "text": "Hem K hem de L ototrof organizmalardır."
+            },
+            {
+                "id": "B",
+                "text": "Birden fazla herbivor tür vardır."
+            },
+            {
+                "id": "C",
+                "text": "M omnivor bir canlıdır."
+            },
+            {
+                "id": "D",
+                "text": "Bazı türler hem av hem de avcıdır."
+            },
+            {
+                "id": "E",
+                "text": "P türü, alt trofik basamaklardaki tüm canlılarla beslenmektedir."
+            }
+        ],
+        "dogruCevap": "E"
+    },
+    {
+        "id": "41",
+        "ders": "Fizik",
+        "konu": "Madde ve Özkütle",
+        "soruMetni": "Yeni keşfedilmiş bir gezegende şekildeki gibi bir balonla yerden yüksekte atmosferik ölçümler yapılması planlanıyor. Atmosfer sıcaklığının sabit olduğu kabul edilen bu gezegende bulunan A, B, C ve D gazlarının sabit sıcaklık ve basınçtaki kütle-hacim grafiği aşağıdaki gibidir. Bu gezegenin atmosferi A, B, C veya D gazlarından oluşabileceği gibi balon da bu gazlarla doldurulabilir. Balonun ve üzerindeki ölçüm cihazlarının ağırlığı ihmal edildiğine göre; I. Atmosfer: A, Balon: B ve D karışımı II. Atmosfer: B, Balon: A III. Atmosfer: C ve D karışımı, Balon: C durumlarından hangilerinde balon yerden havalanarak atmosferik ölçümler yapabilir?",
+        "soruGorseli": "/data/fenimages/41.png",
+        "siklar": [
+            {
+                "id": "A",
+                "text": "Yalnız I"
+            },
+            {
+                "id": "B",
+                "text": "Yalnız II"
+            },
+            {
+                "id": "C",
+                "text": "Yalnız III"
+            },
+            {
+                "id": "D",
+                "text": "I ve II"
+            },
+            {
+                "id": "E",
+                "text": "II ve III"
+            }
+        ],
+        "dogruCevap": "B"
+    },
+    {
+        "id": "42",
+        "ders": "Fizik",
+        "konu": "Kuvvet ve Hareket",
+        "soruMetni": "Otoyolda hareket eden bir otomobilin 30 saniye boyunca yaptığı toplam yer değiştirmenin büyüklüğü ile bu sürede aldığı toplam yolun birbirine eşit olduğu gözlenmiştir. Buna göre otomobil 30 saniye boyunca, I. Sabit hızla hareket etmiştir. II. Sürekli aynı yönde gitmiştir. III. Doğrusal bir yolda hareket etmiştir. yargılarından hangileri kesinlikle doğrudur?",
+        "soruGorseli": "/data/fenimages/42.png",
+        "siklar": [
+            {
+                "id": "A",
+                "text": "Yalnız I"
+            },
+            {
+                "id": "B",
+                "text": "Yalnız II"
+            },
+            {
+                "id": "C",
+                "text": "I ve II"
+            },
+            {
+                "id": "D",
+                "text": "II ve III"
+            },
+            {
+                "id": "E",
+                "text": "I, II ve III"
+            }
+        ],
+        "dogruCevap": "D"
+    },
+    {
+        "id": "43",
+        "ders": "Fizik",
+        "konu": "Elektrik ve Enerji",
+        "soruMetni": "Bir odadaki çalışma masasının yüzeyinde ortalama 750 candela’lık aydınlanma şiddeti; I. 75 watt’lık akkor filamanlı, II. 13 watt’lık LED, III. 40 watt’lık floresan ampullerinden herhangi biri ile tek başına sağlanabilmektedir. Bu ampuller eşit süre çalıştırıldıklarında akkor filamanlı, LED ve floresan ampullerin harcadıkları elektrik enerjileri sırasıyla EI, EII ve EIII ise bunlar arasındaki ilişki aşağıdakilerin hangisinde doğrudur?",
+        "soruGorseli": "/data/fenimages/43.png",
+        "siklar": [
+            {
+                "id": "A",
+                "text": "EI = EII = EIII"
+            },
+            {
+                "id": "B",
+                "text": "EI > EIII > EII"
+            },
+            {
+                "id": "C",
+                "text": "EI > EII = EIII"
+            },
+            {
+                "id": "D",
+                "text": "EI = EIII > EII"
+            },
+            {
+                "id": "E",
+                "text": "EIII > EII > EI"
+            }
+        ],
+        "dogruCevap": "B"
+    },
+    {
+        "id": "44",
+        "ders": "Fizik",
+        "konu": "Isı ve Sıcaklık",
+        "soruMetni": "Isıl etkileşim hâlindeki maddeler arasındaki enerji aktarımı; iletim, konveksiyon veya ışıma yolu ile gerçekleşebilmektedir. Buna göre Güneş’in uzaya verdiği ısının maddesel ortama ihtiyaç duymaksızın Yerküre atmosferinin en dış katmanına ulaşabilmesi durumu; I. iletim, II. ışıma, III. konveksiyon yollarından hangileriyle ısının aktarıldığına örnek olarak verilebilir?",
+        "soruGorseli": "/data/fenimages/44.png",
+        "siklar": [
+            {
+                "id": "A",
+                "text": "Yalnız I"
+            },
+            {
+                "id": "B",
+                "text": "Yalnız II"
+            },
+            {
+                "id": "C",
+                "text": "Yalnız III"
+            },
+            {
+                "id": "D",
+                "text": "I ve II"
+            },
+            {
+                "id": "E",
+                "text": "I, II ve III"
+            }
+        ],
+        "dogruCevap": "B"
+    },
+    {
+        "id": "45",
+        "ders": "Fizik",
+        "konu": "Elektrik Devreleri",
+        "soruMetni": "İç direnci ihmal edilen bir pil, anahtar ile özdeş K, L, M, N, P ve R ampullerini bağlayarak şekildeki elektrik devresini kuran öğrenci ilk gözleminde anahtarın ucunu 1 numaralı noktaya temas ettirip ampullerin parlaklığını gözlemliyor. İkinci gözleminde ise anahtarın ucunu 2 numaralı noktaya temas ettirip ampullerin parlaklığını gözlemliyor. Buna göre öğrencinin yaptığı gözlemlerde hangi ampullerin parlaklığı her iki gözlem için değişmeden aynı kalır?",
+        "soruGorseli": "/data/fenimages/45.png",
+        "siklar": [
+            {
+                "id": "A",
+                "text": "Yalnız K"
+            },
+            {
+                "id": "B",
+                "text": "Yalnız R"
+            },
+            {
+                "id": "C",
+                "text": "L ve M"
+            },
+            {
+                "id": "D",
+                "text": "N ve P"
+            },
+            {
+                "id": "E",
+                "text": "K, N ve P"
+            }
+        ],
+        "dogruCevap": "D"
+    },
+    {
+        "id": "46",
+        "ders": "Fizik",
+        "konu": "Optik ve Aydınlanma",
+        "soruMetni": "Işık şiddeti I olan noktasal bir kaynak şekildeki gibi saydam küresel bir abajurun merkezine yerleştirilmiştir. Bu düzenlemede, K noktasının aydınlanma şiddeti E, abajur yüzeyinden geçen toplam ışık akısı Φ olmaktadır. 1. işlem: Saydam küresel abajur çıkarılıp aynı malzemeden yapılmış daha küçük yarıçaplı başka bir saydam abajur takma, 2. işlem: Yeni abajurun tüm yüzeyini yarı saydam olacak biçimde boyama, 3. işlem: Abajurun zincirini kısaltma işlemleri yapılıyor. Buna göre yapılan işlemler sonucunda ışık şiddeti (I), aydınlanma şiddeti (E) ve ışık akısı (Φ) niceliklerindeki değişikliklerle ilgili aşağıdakilerden hangisi doğrudur?",
+        "soruGorseli": "/data/fenimages/46.png",
+        "siklar": [
+            {
+                "id": "A",
+                "text": "1. işlem sonunda abajur yüzeyinden geçen toplam ışık akısı (Φ) artar."
+            },
+            {
+                "id": "B",
+                "text": "1. işlem sonunda noktasal kaynağın ışık şiddeti (I) azalır."
+            },
+            {
+                "id": "C",
+                "text": "2. işlem sonunda K noktasının aydınlanma şiddeti (E) azalır."
+            },
+            {
+                "id": "D",
+                "text": "2. işlem sonunda noktasal kaynağın ışık şiddeti (I) artar."
+            },
+            {
+                "id": "E",
+                "text": "3. işlem sonunda K noktasının aydınlanma şiddeti (E) değişmez."
+            }
+        ],
+        "dogruCevap": "C"
+    },
+    {
+        "id": "47",
+        "ders": "Fizik",
+        "konu": "Optik - Aynalar",
+        "soruMetni": "Ay ile Yerküre arasındaki uzaklığı ölçmek amacıyla Ay’daki bir astronot, Yerküre’den gönderilen LASER ışınlarının kendi üzerinden geri yansımasını sağlayan bir sistemi Ay yüzeyine yerleştirmek istiyor. Bunun için birkaç tane düzlem aynanın yanı sıra odak noktası F, merkezi M ile gösterilmiş olan çukur ve tümsek aynalar kullanarak eşit bölmeli kareler üzerinde gösterilen şekildeki düzeneklerden birini hazırlayıp bu düzeneği Ay yüzeyine yerleştiriyor. Buna göre astronotun Ay yüzeyine yerleştirdiği sistem; I, II ve III düzeneklerinden hangileri olabilir?",
+        "soruGorseli": "/data/fenimages/47.png",
+        "siklar": [
+            {
+                "id": "A",
+                "text": "Yalnız I"
+            },
+            {
+                "id": "B",
+                "text": "Yalnız III"
+            },
+            {
+                "id": "C",
+                "text": "I ve II"
+            },
+            {
+                "id": "D",
+                "text": "II ve III"
+            },
+            {
+                "id": "E",
+                "text": "I, II ve III"
+            }
+        ],
+        "dogruCevap": "B"
+    },
+    {
+        "id": "48",
+        "ders": "Kimya",
+        "konu": "Kimyasal Bileşikler",
+        "soruMetni": "Aşağıdaki şekilde asal eksenleri çakışık çukur ayna, yakınsak mercek ve S ışık kaynağından oluşan bir düzenek görülmektedir. Aynanın odak noktasında bulunan ışık kaynağından yayılan tek renkli kırmızı ışık, önce aynadan yansıyıp daha sonra mercekte kırılarak asal eksen üzerindeki K noktasında toplanacak şekilde bir yol izlemektedir. Bu sistemde aynanın odak noktasında bulunan ışık kaynağından tek renkli mavi ışık yayılsaydı ışık aynadan yansıyıp mercekten geçtikten sonra asal eksenin neresinde toplanacak şekilde kırılırdı?",
+        "soruGorseli": "/data/fenimages/48.png",
+        "siklar": [
+            {
+                "id": "A",
+                "text": "Kalsiyum ve hidrojen"
+            },
+            {
+                "id": "B",
+                "text": "Kalsiyum ve karbon"
+            },
+            {
+                "id": "C",
+                "text": "Karbon ve oksijen"
+            },
+            {
+                "id": "D",
+                "text": "Oksijen ve hidrojen"
+            },
+            {
+                "id": "E",
+                "text": "Kalsiyum ve oksijen"
+            }
+        ],
+        "dogruCevap": "E"
+    },
+    {
+        "id": "49",
+        "ders": "Kimya",
+        "konu": "Atom ve Periyodik Sistem",
+        "soruMetni": "X 23 ile 12Y 24 element atomları birbirinin izotonudur. Buna göre X element atomuyla ilgili, I. Kütle numarası (A) 23’tür. II. 11Na 23 ile birbirinin izotopudur. III. 10Ne ile izoelektroniktir. ifadelerinden hangileri doğrudur?",
+        "soruGorseli": "/data/fenimages/49.png",
+        "siklar": [
+            {
+                "id": "A",
+                "text": "Yalnız I"
+            },
+            {
+                "id": "B",
+                "text": "Yalnız II"
+            },
+            {
+                "id": "C",
+                "text": "I ve III"
+            },
+            {
+                "id": "D",
+                "text": "II ve III"
+            },
+            {
+                "id": "E",
+                "text": "I, II ve III"
+            }
+        ],
+        "dogruCevap": "C"
+    },
+    {
+        "id": "50",
+        "ders": "Kimya",
+        "konu": "Kimyasal Değişimler",
+        "soruMetni": "Sembolik gösterilişi, I. H2(g) + Cl2(g) -> 2HCl(g) II. CO2(k) -> CO2(g) III. 2NaN3(k) -> 3N2(g) + 2Na(k) olan değişimlerden hangileri kimyasal değişim olarak sınıflandırılır?",
+        "soruGorseli": "/data/fenimages/50.png",
+        "siklar": [
+            {
+                "id": "A",
+                "text": "Yalnız I"
+            },
+            {
+                "id": "B",
+                "text": "Yalnız II"
+            },
+            {
+                "id": "C",
+                "text": "I ve III"
+            },
+            {
+                "id": "D",
+                "text": "II ve III"
+            },
+            {
+                "id": "E",
+                "text": "I, II ve III"
+            }
+        ],
+        "dogruCevap": "C"
+    },
+    {
+        "id": "51",
+        "ders": "Kimya",
+        "konu": "Maddenin Halleri",
+        "soruMetni": "Kapalı bir kapta -50 °C’de katı hâlde bulunan saf cıva (Hg) 1 atm basınçta yavaş yavaş ısıtılıyor. Buna göre Hg ile ilgili, I. -45 °C’de katı hâlde bulunur. II. -39 °C’de katı-sıvı bir arada bulunur. III. 357 °C’de sıvı-gaz bir arada bulunur. ifadelerinden hangileri doğrudur? (Hg için 1 atm basınçta erime noktası -39 °C; kaynama noktası 357 °C’dir.)",
+        "soruGorseli": "/data/fenimages/51.png",
+        "siklar": [
+            {
+                "id": "A",
+                "text": "Yalnız I"
+            },
+            {
+                "id": "B",
+                "text": "Yalnız II"
+            },
+            {
+                "id": "C",
+                "text": "I ve II"
+            },
+            {
+                "id": "D",
+                "text": "I ve III"
+            },
+            {
+                "id": "E",
+                "text": "II ve III"
+            }
+        ],
+        "dogruCevap": "E"
+    },
+    {
+        "id": "52",
+        "ders": "Kimya",
+        "konu": "Mol Kavramı",
+        "soruMetni": "Üç ayrı kapta bulunan H2 gazlarıyla ilgili bilgiler aşağıda verilmiştir. A kabı: Normal şartlarda 1,12 L H2 gazı içerir. B kabı: 1 g H2 molekülü içerir. C kabı: 1,5 x 10^22 tane H2 molekülü içerir. Bu kaplardaki H2 gazlarının mol sayıları sırasıyla nA, nB ve nC olduğuna göre nA, nB ve nC arasındaki ilişki aşağıdakilerden hangisidir? (H = 1 g/mol, Avogadro sayısı (NA) = 6 x 10^23; H2 gazının ideal gaz olarak davrandığı varsayılacaktır.)",
+        "soruGorseli": "/data/fenimages/52.png",
+        "siklar": [
+            {
+                "id": "A",
+                "text": "nB > nA > nC"
+            },
+            {
+                "id": "B",
+                "text": "nB > nC > nA"
+            },
+            {
+                "id": "C",
+                "text": "nA > nB > nC"
+            },
+            {
+                "id": "D",
+                "text": "nC > nA > nB"
+            },
+            {
+                "id": "E",
+                "text": "nC > nB > nA"
+            }
+        ],
+        "dogruCevap": "A"
+    },
+    {
+        "id": "53",
+        "ders": "Kimya",
+        "konu": "Karışımların Ayrılması",
+        "soruMetni": "Ayırma yöntemleri, bileşenlerin bazı fiziksel özelliklerinin farklı olmasından yararlanılarak uygulanır. Buna göre aşağıda verilen ayırma yöntemi ve ayırma yönteminin dayandığı fiziksel özellik eşleştirmelerinden hangisi yanlıştır?",
+        "soruGorseli": "/data/fenimages/53.png",
+        "siklar": [
+            {
+                "id": "A",
+                "text": "Ayırma yöntemi: Diyaliz - Fiziksel özellik: Çözünürlük"
+            },
+            {
+                "id": "B",
+                "text": "Ayırma yöntemi: Yüzdürme - Fiziksel özellik: Yoğunluk"
+            },
+            {
+                "id": "C",
+                "text": "Ayırma yöntemi: Basit damıtma - Fiziksel özellik: Kaynama noktası"
+            },
+            {
+                "id": "D",
+                "text": "Ayırma yöntemi: Özütleme - Fiziksel özellik: Çözünürlük"
+            },
+            {
+                "id": "E",
+                "text": "Ayırma yöntemi: Süzme - Fiziksel özellik: Tanecik boyutu"
+            }
+        ],
+        "dogruCevap": "A"
+    },
+    {
+        "id": "54",
+        "ders": "Kimya",
+        "konu": "Asitler ve Bazlar",
+        "soruMetni": "CO2 ve NH3 gazlarının ayrı kaplarda yeterli miktarda saf suda çözünmesi sağlanarak çözeltiler hazırlanıyor. Buna göre, oluşan çözeltilerle ilgili aşağıdaki ifadelerden hangisi doğrudur? (Saf suyun pH değerinin 7 olduğu varsayılacaktır.)",
+        "soruGorseli": "/data/fenimages/54.png",
+        "siklar": [
+            {
+                "id": "A",
+                "text": "CO2 gazı suda çözündüğünde ortamdaki OH- iyonu derişimi artar."
+            },
+            {
+                "id": "B",
+                "text": "NH3 gazı suda çözündüğünde ortamdaki H+ iyonu derişimi artar."
+            },
+            {
+                "id": "C",
+                "text": "CO2 çözeltisinin pH değeri 7’den büyüktür."
+            },
+            {
+                "id": "D",
+                "text": "NH3 çözeltisi kırmızı turnusol kâğıdının rengini maviye çevirir."
+            },
+            {
+                "id": "E",
+                "text": "NH3 çözeltisinin pH değeri 7’den küçüktür."
+            }
+        ],
+        "dogruCevap": "D"
+    },
+    {
+        "id": "55",
+        "ders": "Biyoloji",
+        "konu": "Hücre Yapısı",
+        "soruMetni": "Kofulların çeşitli hücrelerdeki işlevleriyle ilgili, I. Besin kofulları, içerdikleri besinlerin sindiriminde işlev gören enzimleri kendileri üretir. II. Tatlı sularda yaşayan protistlerdeki kontraktil kofullar, fazla suyun hücreden uzaklaştırılmasında işlev görür. III. Bitki hücrelerinde bulunan merkezî kofullar, küçük kofulların kaynaşmasıyla oluşur. ifadelerinden hangileri doğrudur?",
+        "soruGorseli": "/data/fenimages/55.png",
+        "siklar": [
+            {
+                "id": "A",
+                "text": "Yalnız I"
+            },
+            {
+                "id": "B",
+                "text": "Yalnız III"
+            },
+            {
+                "id": "C",
+                "text": "I ve II"
+            },
+            {
+                "id": "D",
+                "text": "II ve III"
+            },
+            {
+                "id": "E",
+                "text": "I, II ve III"
+            }
+        ],
+        "dogruCevap": "D"
+    },
+    {
+        "id": "56",
+        "ders": "Biyoloji",
+        "konu": "Canlıların Temel Bileşenleri",
+        "soruMetni": "Selüloz, kitin ve nişasta ile ilgili; I. polimer yapıda olma, II. yapısında azot bulundurma, III. dehidrasyon süreci ile oluşma, IV. hayvan hücrelerinde depo edilebilme özelliklerinden hangileri ortaktır?",
+        "soruGorseli": "/data/fenimages/56.png",
+        "siklar": [
+            {
+                "id": "A",
+                "text": "I ve III"
+            },
+            {
+                "id": "B",
+                "text": "I ve IV"
+            },
+            {
+                "id": "C",
+                "text": "II ve III"
+            },
+            {
+                "id": "D",
+                "text": "I, II ve IV"
+            },
+            {
+                "id": "E",
+                "text": "II, III ve IV"
+            }
+        ],
+        "dogruCevap": "A"
+    },
+    {
+        "id": "57",
+        "ders": "Biyoloji",
+        "konu": "Canlılar Dünyası",
+        "soruMetni": "Bakteriler ve Protista alemine ait canlı türleri incelendiğinde aşağıdakilerden hangisi her iki grup için ortak değildir?",
+        "soruGorseli": "/data/fenimages/57.png",
+        "siklar": [
+            {
+                "id": "A",
+                "text": "Tek hücreli türlerin bulunması"
+            },
+            {
+                "id": "B",
+                "text": "Fotosentez yapabilen türlerin bulunması"
+            },
+            {
+                "id": "C",
+                "text": "Hastalık yapabilen türlerin bulunması"
+            },
+            {
+                "id": "D",
+                "text": "Eşeysiz çoğalabilen türlerin bulunması"
+            },
+            {
+                "id": "E",
+                "text": "Fagositoz yapabilen türlerin bulunması"
+            }
+        ],
+        "dogruCevap": "E"
+    },
+    {
+        "id": "58",
+        "ders": "Biyoloji",
+        "konu": "Hücre Bölünmeleri",
+        "soruMetni": "Bir biyoloji öğretmeni, tamamlandığında 2 yavru hücre oluşan bir hücre döngüsünün evrelerini öğrencilerinden modellemelerini istemiştir. Aşağıda bir öğrencinin hazırladığı model verilmiştir. Buna göre öğrencinin hazırladığı modelle ilgili aşağıdakilerden hangisi söylenemez?",
+        "soruGorseli": "/data/fenimages/58.png",
+        "siklar": [
+            {
+                "id": "A",
+                "text": "Hücre bölünmesi tipi olarak mitoz örnek verilmiştir."
+            },
+            {
+                "id": "B",
+                "text": "Bölünen hücrenin kromozom sayısı 2n=8’dir."
+            },
+            {
+                "id": "C",
+                "text": "İnterfaz evresi modelde yer almamıştır."
+            },
+            {
+                "id": "D",
+                "text": "Hücre tipi olarak hayvan hücresi örnek verilmiştir."
+            },
+            {
+                "id": "E",
+                "text": "Yavru hücrelerin kromozom sayısı diploittir."
+            }
+        ],
+        "dogruCevap": "B"
+    },
+    {
+        "id": "59",
+        "ders": "Biyoloji",
+        "konu": "Kalıtım",
+        "soruMetni": "İnsanlarda bazı karakterlerin kalıtımı, geni taşıyan ebeveynlerin ve bu ebeveynlerden doğacak olan çocukların cinsiyetine bağlıdır. Aşağıda bu şekilde kalıtılan renk körlüğü hastalığının bir ailedeki seyri gösterilmiştir. Anne ve babanın fenotipinin bilinmediği bu kalıtım şemasına göre aşağıdakilerden hangisi söylenemez?",
+        "soruGorseli": "/data/fenimages/59.png",
+        "siklar": [
+            {
+                "id": "A",
+                "text": "Anne ve babanın genotipinde renk körlüğünden sorumlu alel bulunmaktadır."
+            },
+            {
+                "id": "B",
+                "text": "Bu çiftin kız ve erkek çocuklarının renk körü olma olasılığı eşittir."
+            },
+            {
+                "id": "C",
+                "text": "Bu hastalık, X’e bağlı çekinik bir alel nedeniyle ortaya çıkmaktadır."
+            },
+            {
+                "id": "D",
+                "text": "Baba, tüm kız çocuklarına renk körlüğü ile ilgili aleli aktarmıştır."
+            },
+            {
+                "id": "E",
+                "text": "Bu çiftin renk körü kız çocukları olduğuna göre anne renk körü olmalıdır."
+            }
+        ],
+        "dogruCevap": "E"
+    },
+    {
+        "id": "60",
+        "ders": "Biyoloji",
+        "konu": "Ekosistem Ekolojisi",
+        "soruMetni": "Aşağıda karasal ekosisteme ait bir besin ağı verilmiştir. Bu besin ağıyla ilgili, I. Üç trofik düzeyden oluşmaktadır. II. Alt trofik düzeyden üst trofik düzeylere doğru gidildikçe aktarılan enerji miktarı azalır. III. İkincil tüketiciler basamağında bulunan canlılar en fazla biyokütleye sahiptir. ifadelerinden hangileri doğrudur?",
+        "soruGorseli": "/data/fenimages/60.png",
+        "siklar": [
+            {
+                "id": "A",
+                "text": "Yalnız I"
+            },
+            {
+                "id": "B",
+                "text": "Yalnız II"
+            },
+            {
+                "id": "C",
+                "text": "Yalnız III"
+            },
+            {
+                "id": "D",
+                "text": "I ve II"
+            },
+            {
+                "id": "E",
+                "text": "II ve III"
+            }
+        ],
+        "dogruCevap": "B"
+    }
+]

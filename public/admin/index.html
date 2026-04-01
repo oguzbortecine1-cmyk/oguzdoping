@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catli Admin Panel</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./admin.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        outfit: ['Outfit', 'sans-serif'],
+                    },
+                    colors: {
+                        iosBg: '#F2F2F7',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-slate-200 font-outfit min-h-screen flex items-center justify-center p-4">
+
+    <!-- Mobile Simulator Container -->
+    <div
+        class="w-full max-w-md h-[90vh] bg-iosBg rounded-[42px] shadow-2xl overflow-hidden flex flex-col relative border-[8px] border-slate-900 ring-1 ring-slate-400">
+
+        <!-- Status Bar Simulator -->
+        <div
+            class="h-10 px-8 flex items-center justify-between text-[11px] font-bold text-slate-900 bg-white/50 backdrop-blur-md sticky top-0 z-20">
+            <span>9:41</span>
+            <div class="flex items-center gap-1.5">
+                <span
+                    class="w-4 h-2.5 border border-slate-900 rounded-sm relative after:content-[''] after:absolute after:right-[-3px] after:top-[2px] after:w-1 after:h-1.5 after:bg-slate-900 after:rounded-r-sm"></span>
+                <span>LTE</span>
+            </div>
+        </div>
+
+        <!-- Header -->
+        <header
+            class="px-6 py-4 bg-white/80 backdrop-blur-xl border-b border-slate-200 flex items-center justify-between sticky top-10 z-20">
+            <div class="flex flex-col">
+                <h1 class="text-xl font-black text-slate-900 tracking-tight leading-tight">Yönetici Paneli</h1>
+                <p id="view-subtitle" class="text-[10px] font-bold text-cyan-500 uppercase tracking-widest">Genel Bakış
+                </p>
+            </div>
+            <a href="../index.html"
+                class="w-10 h-10 rounded-2xl bg-slate-100 flex items-center justify-center text-slate-400 hover:bg-slate-200 transition-all active:scale-95">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+                    <polyline points="9 22 9 12 15 12 15 22" />
+                </svg>
+            </a>
+        </header>
+
+        <!-- Main Content Area -->
+        <main class="flex-1 overflow-y-auto custom-scrollbar p-5 pb-24">
+
+            <!-- Dashboard View -->
+            <section id="dashboard-view" class="view active space-y-6 animate-in fade-in duration-300">
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="bg-white p-4 rounded-[24px] shadow-sm border border-slate-100 flex flex-col gap-2">
+                        <div
+                            class="w-10 h-10 rounded-2xl bg-orange-100 text-orange-500 flex items-center justify-center font-bold text-lg">
+                            📖</div>
+                        <h3 id="stat-turkish" class="text-2xl font-black text-slate-900">0</h3>
+                        <p class="text-[10px] font-bold text-slate-400 uppercase">Türkçe</p>
+                    </div>
+                    <div class="bg-white p-4 rounded-[24px] shadow-sm border border-slate-100 flex flex-col gap-2">
+                        <div
+                            class="w-10 h-10 rounded-2xl bg-cyan-100 text-cyan-500 flex items-center justify-center font-bold text-lg">
+                            🔬</div>
+                        <h3 id="stat-science" class="text-2xl font-black text-slate-900">0</h3>
+                        <p class="text-[10px] font-bold text-slate-400 uppercase">Fen</p>
+                    </div>
+                    <div class="bg-white p-4 rounded-[24px] shadow-sm border border-slate-100 flex flex-col gap-2">
+                        <div
+                            class="w-10 h-10 rounded-2xl bg-blue-100 text-blue-500 flex items-center justify-center font-bold text-lg">
+                            🌍</div>
+                        <h3 id="stat-social" class="text-2xl font-black text-slate-900">0</h3>
+                        <p class="text-[10px] font-bold text-slate-400 uppercase">Sosyal</p>
+                    </div>
+                    <div class="bg-white p-4 rounded-[24px] shadow-sm border border-slate-100 flex flex-col gap-2">
+                        <div
+                            class="w-10 h-10 rounded-2xl bg-amber-100 text-amber-500 flex items-center justify-center font-bold text-lg">
+                            ✨</div>
+                        <h3 id="stat-religion" class="text-2xl font-black text-slate-900">0</h3>
+                        <p class="text-[10px] font-bold text-slate-400 uppercase">Din</p>
+                    </div>
+                </div>
+
+                <div
+                    class="bg-slate-900 p-5 rounded-[28px] shadow-lg shadow-slate-200/50 flex items-center justify-between text-white">
+                    <div class="flex flex-col">
+                        <span
+                            class="text-[10px] font-bold text-slate-400 uppercase tracking-widest leading-none mb-1">Toplam
+                            Soru Havuzu</span>
+                        <h2 id="stat-total" class="text-3xl font-black tracking-tight">0</h2>
+                    </div>
+                    <div class="w-12 h-12 rounded-2xl bg-white/10 flex items-center justify-center text-2xl font-bold">
+                        📚</div>
+                </div>
+            </section>
+
+            <!-- Questions List View -->
+            <section id="questions-view" class="view hidden space-y-4 animate-in fade-in duration-300">
+                <div class="relative">
+                    <input type="text" id="search-input" placeholder="Soru ara..."
+                        class="w-full h-12 bg-white rounded-2xl pl-10 pr-4 text-sm font-semibold border-none shadow-sm focus:ring-2 focus:ring-cyan-500/20 active:scale-[0.99] transition-all">
+                    <div class="absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="11" cy="11" r="8" />
+                            <path d="m21 21-4.3-4.3" />
+                        </svg>
+                    </div>
+                </div>
+
+                <div
+                    class="flex flex-nowrap gap-2 sticker sticky top-0 bg-iosBg pt-1 pb-3 z-10 overflow-x-auto no-scrollbar w-full">
+                    <button
+                        class="cat-tab active px-4 py-2 rounded-xl bg-white text-slate-900 text-xs font-bold border border-slate-100 shadow-sm whitespace-nowrap active:scale-95 transition-all min-w-fit"
+                        data-cat="" onclick="filterByCategory('')">Tümü <span id="tab-count-all"
+                            class="ml-1 opacity-50">0</span></button>
+                    <button
+                        class="cat-tab px-4 py-2 rounded-xl bg-white text-slate-400 text-xs font-bold border border-slate-100 shadow-sm whitespace-nowrap active:scale-95 transition-all min-w-fit"
+                        data-cat="turkish" onclick="filterByCategory('turkish')">Türkçe <span id="tab-count-turkish"
+                            class="ml-1 opacity-50">0</span></button>
+                    <button
+                        class="cat-tab px-4 py-2 rounded-xl bg-white text-slate-400 text-xs font-bold border border-slate-100 shadow-sm whitespace-nowrap active:scale-95 transition-all min-w-fit"
+                        data-cat="science" onclick="filterByCategory('science')">Fen <span id="tab-count-science"
+                            class="ml-1 opacity-50">0</span></button>
+                    <button
+                        class="cat-tab px-4 py-2 rounded-xl bg-white text-slate-400 text-xs font-bold border border-slate-100 shadow-sm whitespace-nowrap active:scale-95 transition-all min-w-fit"
+                        data-cat="social" onclick="filterByCategory('social')">Sosyal <span id="tab-count-social"
+                            class="ml-1 opacity-50">0</span></button>
+                    <button
+                        class="cat-tab px-4 py-2 rounded-xl bg-white text-slate-400 text-xs font-bold border border-slate-100 shadow-sm whitespace-nowrap active:scale-95 transition-all min-w-fit"
+                        data-cat="religion" onclick="filterByCategory('religion')">Din <span id="tab-count-religion"
+                            class="ml-1 opacity-50">0</span></button>
+                </div>
+
+                <!-- Hidden filter for compatibility -->
+                <select id="filter-category" style="display:none;">
+                    <option value="">Tümü</option>
+                    <option value="turkish">Türkçe</option>
+                    <option value="science">Fen</option>
+                    <option value="social">Sosyal</option>
+                    <option value="religion">Din</option>
+                </select>
+                <select id="filter-difficulty" style="display:none;">
+                    <option value="">Tümü</option>
+                    <option value="easy">Kolay</option>
+                    <option value="medium">Orta</option>
+                    <option value="hard">Zor</option>
+                </select>
+
+                <div id="questions-container" class="space-y-3 pb-4">
+                    <!-- Loaded dynamically via admin.js -->
+                    <div class="animate-pulse space-y-3">
+                        <div class="h-20 bg-white/50 rounded-2xl border border-slate-100"></div>
+                        <div class="h-20 bg-white/50 rounded-2xl border border-slate-100"></div>
+                        <div class="h-20 bg-white/50 rounded-2xl border border-slate-100"></div>
+                    </div>
+                </div>
+
+                <!-- Template for table-based script compat -->
+                <table style="display:none">
+                    <tbody id="questions-tbody"></tbody>
+                </table>
+            </section>
+
+            <!-- Add/Edit Question View -->
+            <section id="add-question-view" class="view hidden space-y-6 animate-in fade-in duration-300">
+                <form id="question-form" class="space-y-6">
+                    <input type="hidden" id="question-id">
+
+                    <div class="space-y-2">
+                        <label class="text-[11px] font-bold text-slate-400 uppercase tracking-wider ml-1">Kategori &
+                            Zorluk</label>
+                        <div class="grid grid-cols-2 gap-3">
+                            <select id="question-category"
+                                class="w-full h-12 bg-white rounded-2xl px-4 text-sm font-semibold border-none shadow-sm focus:ring-2 focus:ring-cyan-500/20"
+                                required>
+                                <option value="turkish">Türkçe</option>
+                                <option value="science">Fen</option>
+                                <option value="social">Sosyal</option>
+                                <option value="religion">Din</option>
+                            </select>
+                            <select id="question-difficulty"
+                                class="w-full h-12 bg-white rounded-2xl px-4 text-sm font-semibold border-none shadow-sm focus:ring-2 focus:ring-cyan-500/20">
+                                <option value="easy">Kolay</option>
+                                <option value="medium" selected>Orta</option>
+                                <option value="hard">Zor</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="space-y-2">
+                        <label class="text-[11px] font-bold text-slate-400 uppercase tracking-wider ml-1">Soru
+                            Metni</label>
+                        <textarea id="question-text" rows="3"
+                            class="w-full bg-white rounded-2xl p-4 text-sm font-semibold border-none shadow-sm focus:ring-2 focus:ring-cyan-500/20 resize-none"
+                            placeholder="Soru metnini buraya yazın..." required></textarea>
+                    </div>
+
+                    <div class="space-y-2">
+                        <label class="text-[11px] font-bold text-slate-400 uppercase tracking-wider ml-1">Görsel
+                            (Opsiyonel)</label>
+                        <div class="flex gap-2">
+                            <input type="text" id="question-image"
+                                class="flex-1 h-12 bg-white rounded-2xl px-4 text-xs font-mono border-none shadow-sm"
+                                placeholder="URL veya yol...">
+                            <button type="button" id="upload-btn"
+                                class="px-4 h-12 rounded-2xl bg-slate-900 text-white font-bold text-xs hover:bg-slate-800 transition-all active:scale-95">Yükle</button>
+                            <input type="file" id="image-upload" accept="image/*" class="hidden">
+                        </div>
+                        <div id="image-preview"
+                            class="mt-2 rounded-2xl bg-white p-2 border border-slate-100 shadow-sm hidden"></div>
+                    </div>
+
+                    <div class="space-y-3">
+                        <label class="text-[11px] font-bold text-slate-400 uppercase tracking-wider ml-1">Şıklar</label>
+                        <div class="space-y-2">
+                            <div class="flex items-center gap-3">
+                                <span
+                                    class="w-8 h-8 rounded-lg bg-slate-100 flex items-center justify-center text-[11px] font-black text-slate-400">A</span>
+                                <input type="text" id="option-0"
+                                    class="flex-1 h-11 bg-white rounded-xl px-4 text-sm font-semibold border-none shadow-sm"
+                                    placeholder="A şıkkı" required>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <span
+                                    class="w-8 h-8 rounded-lg bg-slate-100 flex items-center justify-center text-[11px] font-black text-slate-400">B</span>
+                                <input type="text" id="option-1"
+                                    class="flex-1 h-11 bg-white rounded-xl px-4 text-sm font-semibold border-none shadow-sm"
+                                    placeholder="B şıkkı" required>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <span
+                                    class="w-8 h-8 rounded-lg bg-slate-100 flex items-center justify-center text-[11px] font-black text-slate-400">C</span>
+                                <input type="text" id="option-2"
+                                    class="flex-1 h-11 bg-white rounded-xl px-4 text-sm font-semibold border-none shadow-sm"
+                                    placeholder="C şıkkı" required>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <span
+                                    class="w-8 h-8 rounded-lg bg-slate-100 flex items-center justify-center text-[11px] font-black text-slate-400">D</span>
+                                <input type="text" id="option-3"
+                                    class="flex-1 h-11 bg-white rounded-xl px-4 text-sm font-semibold border-none shadow-sm"
+                                    placeholder="D şıkkı" required>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="space-y-2">
+                        <label class="text-[11px] font-bold text-slate-400 uppercase tracking-wider ml-1">Doğru
+                            Cevap</label>
+                        <select id="correct-option"
+                            class="w-full h-12 bg-white rounded-2xl px-4 text-sm font-extrabold text-cyan-500 border-none shadow-sm focus:ring-2 focus:ring-cyan-500/20"
+                            required>
+                            <option value="0">A Şıkkı</option>
+                            <option value="1">B Şıkkı</option>
+                            <option value="2">C Şıkkı</option>
+                            <option value="3">D Şıkkı</option>
+                        </select>
+                    </div>
+
+                    <div class="space-y-2">
+                        <label class="text-[11px] font-bold text-slate-400 uppercase tracking-wider ml-1">Açıklama
+                            (Opsiyonel)</label>
+                        <textarea id="question-explanation" rows="2"
+                            class="w-full bg-white rounded-2xl p-4 text-sm font-semibold border-none shadow-sm focus:ring-2 focus:ring-cyan-500/20 resize-none"
+                            placeholder="Cevap açıklamasını buraya yazın..."></textarea>
+                    </div>
+
+                    <div class="flex gap-4 pt-4">
+                        <span id="form-title" class="hidden"></span>
+                        <button type="button" id="cancel-btn"
+                            class="flex-1 h-14 bg-white rounded-2xl text-slate-400 font-black tracking-tight border border-slate-100 shadow-sm active:scale-95 transition-all">İPTAL</button>
+                        <button type="submit"
+                            class="flex-1 h-14 bg-slate-900 text-white rounded-2xl font-black tracking-tight shadow-xl shadow-slate-200 active:scale-95 transition-all">KAYDET</button>
+                    </div>
+                </form>
+            </section>
+
+            <!-- Import/Export View -->
+            <section id="import-export-view" class="view hidden space-y-6 animate-in fade-in duration-300">
+                <div class="bg-white p-6 rounded-[28px] border border-slate-100 shadow-sm space-y-4">
+                    <div
+                        class="w-12 h-12 rounded-2xl bg-indigo-100 text-indigo-500 flex items-center justify-center text-xl">
+                        📥</div>
+                    <div class="space-y-1">
+                        <h3 class="text-lg font-black text-slate-900">Veri Aktar (Import)</h3>
+                        <p class="text-[11px] font-bold text-slate-400 leading-relaxed uppercase">JSON DOSYASINDAN
+                            SORULARI TOPLU HALDE YÜKLEYİN</p>
+                    </div>
+                    <input type="file" id="import-file" accept=".json" class="hidden">
+                    <button id="import-btn"
+                        class="w-full h-12 bg-slate-100 text-slate-900 rounded-2xl font-black text-xs tracking-wider active:scale-95 transition-all">DOSYA
+                        SEÇ VE YÜKLE</button>
+                </div>
+
+                <div class="bg-white p-6 rounded-[28px] border border-slate-100 shadow-sm space-y-4">
+                    <div
+                        class="w-12 h-12 rounded-2xl bg-emerald-100 text-emerald-500 flex items-center justify-center text-xl">
+                        📤</div>
+                    <div class="space-y-1">
+                        <h3 class="text-lg font-black text-slate-900">Veri Al (Export)</h3>
+                        <p class="text-[11px] font-bold text-slate-400 leading-relaxed uppercase">TÜM SORULARI JSON
+                            FORMATINDA YEDEKLEYİN</p>
+                    </div>
+                    <button id="export-btn"
+                        class="w-full h-12 bg-slate-900 text-white rounded-2xl font-black text-xs tracking-wider active:scale-95 transition-all shadow-lg shadow-slate-200">JSON
+                        İNDİR</button>
+                </div>
+            </section>
+
+            <!-- Stories Management View -->
+            <section id="stories-view" class="view hidden space-y-6 animate-in fade-in duration-300">
+                <div class="bg-white p-6 rounded-[28px] border border-slate-100 shadow-sm space-y-4">
+                    <div class="flex items-center gap-3 mb-2">
+                        <div
+                            class="w-10 h-10 rounded-2xl bg-pink-100 text-pink-500 flex items-center justify-center text-xl">
+                            📸</div>
+                        <div>
+                            <h3 class="text-lg font-black text-slate-900">Yeni Hikaye Ekle</h3>
+                            <p class="text-[11px] font-bold text-slate-400 uppercase">TAKİPÇİLERİNİZE DUYURU YAPIN</p>
+                        </div>
+                    </div>
+
+                    <form id="story-form" class="space-y-3">
+                        <input type="text" id="story-title" placeholder="Başlık (örn: YENİ!)"
+                            class="w-full h-12 bg-slate-50 rounded-2xl px-4 text-sm font-bold border-none shadow-sm focus:ring-2 focus:ring-pink-500/20"
+                            required>
+
+                        <input type="text" id="story-image" placeholder="Görsel URL"
+                            class="w-full h-12 bg-slate-50 rounded-2xl px-4 text-sm font-bold border-none shadow-sm focus:ring-2 focus:ring-pink-500/20"
+                            required>
+
+                        <textarea id="story-text" rows="3" placeholder="Hikaye Metni (İsteğe bağlı)"
+                            class="w-full bg-slate-50 rounded-2xl p-4 text-sm font-bold border-none shadow-sm focus:ring-2 focus:ring-pink-500/20 resize-none"></textarea>
+
+                        <div class="space-y-2 pt-1">
+                            <label class="text-[10px] font-bold text-slate-400 uppercase tracking-wider ml-1">Halka
+                                Rengi</label>
+                            <input type="hidden" id="story-color" value="from-pink-500 via-red-500 to-yellow-500">
+                            <div id="color-options" class="flex flex-wrap gap-2">
+                                <!-- Colors loaded via JS -->
+                            </div>
+                        </div>
+
+                        <button type="submit"
+                            class="w-full h-12 bg-slate-900 text-white rounded-2xl font-black text-xs tracking-wider active:scale-95 transition-all shadow-lg shadow-slate-200 mt-2">
+                            HİKAYEYİ PAYLAŞ
+                        </button>
+                    </form>
+                </div>
+
+                <div class="space-y-2">
+                    <h3 class="text-xs font-black text-slate-400 uppercase tracking-widest ml-4">AKTİF HİKAYELER</h3>
+                    <div id="stories-list" class="space-y-3">
+                        <!-- Loaded via JS -->
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Bottom Tabs Navigation -->
+        <nav
+            class="absolute bottom-0 left-0 right-0 h-24 bg-white/80 backdrop-blur-2xl border-t border-slate-100 px-6 flex items-center justify-between pb-4 z-20">
+            <button class="nav-item active flex flex-col items-center gap-1 group" data-view="dashboard">
+                <div
+                    class="w-10 h-10 rounded-2xl flex items-center justify-center transition-all bg-slate-100 text-slate-400 group-[.active]:bg-slate-900 group-[.active]:text-white">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <rect width="7" height="9" x="3" y="3" rx="1" />
+                        <rect width="7" height="5" x="14" y="3" rx="1" />
+                        <rect width="7" height="9" x="14" y="12" rx="1" />
+                        <rect width="7" height="5" x="3" y="16" rx="1" />
+                    </svg>
+                </div>
+                <!-- <span class="text-[8px] font-black uppercase tracking-widest text-slate-400 group-[.active]:text-slate-900">Ozet</span> -->
+            </button>
+            <button class="nav-item flex flex-col items-center gap-1 group" data-view="questions">
+                <div
+                    class="w-10 h-10 rounded-2xl flex items-center justify-center transition-all bg-slate-100 text-slate-400 group-[.active]:bg-slate-900 group-[.active]:text-white">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z" />
+                        <polyline points="14 2 14 8 20 8" />
+                    </svg>
+                </div>
+            </button>
+            <button class="nav-item flex flex-col items-center gap-1 group" data-view="add-question">
+                <div
+                    class="w-10 h-10 rounded-2xl flex items-center justify-center transition-all bg-slate-100 text-slate-400 group-[.active]:bg-slate-900 group-[.active]:text-white">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M5 12h14" />
+                        <path d="M12 5v14" />
+                    </svg>
+                </div>
+            </button>
+            <button class="nav-item flex flex-col items-center gap-1 group" data-view="import-export">
+                <div
+                    class="w-10 h-10 rounded-2xl flex items-center justify-center transition-all bg-slate-100 text-slate-400 group-[.active]:bg-slate-900 group-[.active]:text-white">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                        <polyline points="7 10 12 15 17 10" />
+                        <line x1="12" x2="12" y1="3" y2="15" />
+                    </svg>
+                </div>
+            </button>
+            <button class="nav-item flex flex-col items-center gap-1 group" data-view="stories">
+                <div
+                    class="w-10 h-10 rounded-2xl flex items-center justify-center transition-all bg-slate-100 text-slate-400 group-[.active]:bg-slate-900 group-[.active]:text-white">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="10" />
+                        <circle cx="12" cy="12" r="4" />
+                        <line x1="4.93" y1="4.93" x2="9.17" y2="9.17" />
+                        <line x1="14.83" y1="14.83" x2="19.07" y2="19.07" />
+                        <line x1="14.83" y1="9.17" x2="19.07" y2="4.93" />
+                        <line x1="14.83" y1="9.17" x2="18.36" y2="5.64" />
+                        <line x1="4.93" y1="19.07" x2="9.17" y2="14.83" />
+                    </svg>
+                </div>
+            </button>
+        </nav>
+
+        <!-- Toast Notifications Container -->
+        <div id="toast-container"
+            class="absolute top-28 left-4 right-4 z-[100] flex flex-col gap-2 pointer-events-none"></div>
+
+        <!-- Confirmation Modal (Simulator Style) -->
+        <div id="confirm-modal"
+            class="absolute inset-0 z-[150] bg-slate-900/40 backdrop-blur-sm hidden animate-in fade-in duration-200 p-8 flex items-center justify-center">
+            <div
+                class="bg-white w-full rounded-[38px] p-6 shadow-2xl animate-in zoom-in-95 duration-300 space-y-6 text-center">
+                <div
+                    class="w-16 h-16 rounded-[24px] bg-red-100 text-red-500 flex items-center justify-center text-3xl mx-auto">
+                    🗑️</div>
+                <div class="space-y-2">
+                    <h3 id="modal-title" class="text-xl font-black text-slate-900">Emin misiniz?</h3>
+                    <p id="modal-message" class="text-sm font-bold text-slate-400 uppercase leading-relaxed">BU SORU
+                        KALICI OLARAK HAVUZDAN SILINECEKTIR.</p>
+                </div>
+                <div class="flex gap-3">
+                    <button id="modal-cancel"
+                        class="flex-1 h-12 bg-slate-100 text-slate-400 font-black rounded-2xl active:scale-95 transition-all">İPTAL</button>
+                    <button id="modal-confirm"
+                        class="flex-1 h-12 bg-red-500 text-white font-black rounded-2xl shadow-lg shadow-red-200 active:scale-95 transition-all">EVET,
+                        SİL</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="sr-only">
+        <div class="option-group"><input type="text" id="option-4"></div>
+    </div>
+
+    <script src="./admin.js"></script>
+</body>
+
+</html>
